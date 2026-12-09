@@ -17,7 +17,7 @@ package com.twopointers.oppositediretionpointers;
 
 public class ReverseCustomerReferenceString {
     public static String reverseReferenceString(String ref){
-        if (ref==null && ref.isEmpty()){
+        if (ref==null || ref.isEmpty()){
             return ref;
         }
         char[] words=ref.toCharArray();
