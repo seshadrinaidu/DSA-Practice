@@ -5,11 +5,7 @@ public class FindPairClosestZero {
         if (arr == null || arr.length < 2) {
             return new int[0];
         }
-        int left = 0;
-        int right = arr.length - 1;
-        int bestLeft = 0;
-        int bestRight = 0;
-        int bestDifference = Integer.MAX_VALUE;
+        int left = 0, right = arr.length - 1, bestLeft = 0, bestRight = 0, bestDifference = Integer.MAX_VALUE;
         while (left < right) {
             int currentSum =  arr[left] + arr[right];
             int absoluteDifference = Math.abs(currentSum);

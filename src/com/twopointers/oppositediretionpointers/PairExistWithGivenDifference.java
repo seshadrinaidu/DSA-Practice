@@ -11,7 +11,6 @@ public class PairExistWithGivenDifference {
                 continue;
             }
             int difference = arr[right] - arr[left];
-
             if (difference == k) {
                 return true;
             } else if (difference < k) {

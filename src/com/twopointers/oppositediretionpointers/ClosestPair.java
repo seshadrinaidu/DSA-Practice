@@ -5,12 +5,7 @@ public class ClosestPair {
         if (arr.length<=0|| target==0){
             return;
         }
-        int left=0;
-        int right=arr.length-1;
-
-        int bestLeft=0;
-        int bestRight=0;
-        int bestDifference=Integer.MAX_VALUE;
+        int left=0,right=arr.length-1,bestLeft=0,bestRight=0, bestDifference=Integer.MAX_VALUE;
         while (left<right){
             int sum=(arr[left]+arr[right]);
             int currentDifference=Math.abs(target-sum);
@@ -29,7 +24,6 @@ public class ClosestPair {
             }
         }
         System.out.println(bestLeft+" "+bestRight);
-
     }
     public static void main(String[] args){
         int[] arr={1,4,6,8,10};
